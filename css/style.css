@@ -1,0 +1,17 @@
+
+body{margin:0;font-family:Arial,sans-serif;color:#222;line-height:1.6}
+.container{max-width:1200px;margin:auto;padding:20px}
+header{background:#1f2937;color:#fff}
+header .container{display:flex;justify-content:space-between;align-items:center}
+header a{color:#fff;text-decoration:none;font-weight:bold}
+.hero{background:#f3f4f6;padding:40px 0}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.product{border:1px solid #ddd;padding:15px}
+.product img{width:100%;height:180px;background:#e5e7eb}
+.price{font-size:20px;font-weight:bold;margin:10px 0}
+table{width:100%;border-collapse:collapse;margin:30px 0}
+td,th{border:1px solid #ddd;padding:8px;text-align:left}
+.form{background:#e5e7eb;padding:25px;margin-top:30px}
+input,button{width:100%;padding:10px;margin:10px 0}
+button{background:#2563eb;color:#fff;border:none;font-size:16px}
+footer{background:#111827;color:#fff;padding:20px 0;margin-top:40px}
